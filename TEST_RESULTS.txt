@@ -1,0 +1,9 @@
+(node:623) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:630) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS: login, dashboard, pages and teacher access restriction
+PASS: student creation, record entry, analytics recalculation and classification
+PASS: validation, CSV export and cascade deletion
+PASS: administrator account creation and new account login
+PASS: SQLite integrity check (temporary test copy)
